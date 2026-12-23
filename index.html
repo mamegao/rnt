@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>進路案別・具体的な学校名と費用比較表（2026年度基準）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --text: #1f2937;
+    --muted: #64748b;
+    --border: #dfe4ea;
+    --accent: #1e40af;
+    --accent-soft: #eff6ff;
+    --ok: #15803d;
+    --ok-soft: #dcfce7;
+    --warn: #b45309;
+    --warn-soft: #fef3c7;
+    --danger: #b91c1c;
+    --danger-soft: #fee2e2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Zen Maru Gothic', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+  header {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 6px solid var(--accent);
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin-bottom: 18px;
+  }
+  header h1 {
+    margin: 0 0 6px;
+    font-size: 1.38rem;
+    color: var(--accent);
+  }
+  header p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  .btn-print {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-family: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+    float: right;
+  }
+  .btn-print:hover { opacity: 0.9; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+  }
+  .card h2 {
+    margin: 0 0 12px;
+    font-size: 1.1rem;
+    color: var(--accent);
+  }
+  .table-wrap { overflow-x: auto; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.87rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: #eef2f6;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  tr:nth-child(even) td { background: #fafbfc; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .badge {
+    display: inline-block;
+    font-size: 0.74rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .badge-ok { background: var(--ok-soft); color: var(--ok); }
+  .badge-warn { background: var(--warn-soft); color: var(--warn); }
+  .badge-danger { background: var(--danger-soft); color: var(--danger); }
+  .school-name { font-weight: 700; color: #0f172a; }
+  .note {
+    font-size: 0.83rem;
+    color: var(--muted);
+    background: #f8fafc;
+    border: 1px dashed var(--border);
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-top: 12px;
+  }
+  .small { font-size: 0.78rem; color: var(--muted); }
+  @media (max-width: 760px) {
+    body { padding: 12px; }
+    .btn-print { float: none; margin-bottom: 10px; }
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .btn-print { display: none; }
+    .card, header { break-inside: avoid; border: 1px solid #ccc; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <button class="btn-print" onclick="window.print()">印刷 / PDF保存</button>
+    <h1>進路案別・具体的な学校名と費用比較表</h1>
+    <p>対象：都立小金井北高校1年（西東京市周辺から通学想定・費用を抑えたい・「細かく言われないと動けない」特性に配慮）／2026年度 就学支援金基準</p>
+  </header>
+
+  <div class="card">
+    <h2>1. 進路ケース別：具体的な学校名・費用・特性との相性</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:15%;">進路ルート</th>
+            <th style="width:20%;">具体的な学校名</th>
+            <th style="width:17%;">学費・費用の目安<br><span class="small">（支援金適用後）</span></th>
+            <th style="width:14%;">通いやすさ・特徴</th>
+            <th style="width:14%;">特性との相性<br><span class="small">（指示待ち・管理苦手）</span></th>
+            <th style="width:20%;">現実的な動き方・注意点</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- ① 現校 -->
+          <tr>
+            <td><strong>① 現校でがんばる</strong><br><span class="small">（全日制）</span></td>
+            <td><span class="school-name">都立小金井北高等学校</span><br><span class="small">（現在の在籍校）</span></td>
+            <td class="num"><strong>年間 数万円〜</strong><br><span class="small">授業料：実質0円<br>教材・行事費等のみ<br>（転校の初期費用なし）</span></td>
+            <td>通い慣れた環境。<br>毎日登校の強制力あり。</td>
+            <td><span class="badge badge-warn">条件付き △</span><br><span class="small">集団授業のペースが速く、提出物管理で詰まりやすい。</span></td>
+            <td>担任に<strong>「未提出物の個別声かけ」などの配慮</strong>を相談。まずは1年の単位回収を最優先にする。</td>
+          </tr>
+
+          <!-- ② 定時制（本命） -->
+          <tr>
+            <td><strong>② 2年より定時制</strong><br><span class="small">（都立・単位制）</span></td>
+            <td>
+              <span class="school-name">都立新宿山吹高校</span><br><span class="small">（定時制／新宿区）</span><br><br>
+              <span class="school-name">都立稔ヶ丘高校</span><br><span class="small">（チャレンジスクール／中野区）</span><br><br>
+              <span class="school-name">都立立川緑高校</span><br><span class="small">（チャレンジスクール／立川市）</span>
+            </td>
+            <td class="num"><strong>年間 数万円程度</strong><br><span class="small">入学料：2,100円<br>授業料：1単位1,740円<br>（就学支援金で実質0円）<br>＋教科書代・徴収金等</span></td>
+            <td>毎日通う時間割あり。<br>西武線・中央線でアクセス可。<br>チャレンジスクールは三部制（午前・午後・夜間）で選択可。</td>
+            <td><span class="badge badge-ok">最有力 ◎</span><br><span class="small">時間割の強制力があり、授業もゆっくり。不登校・発達特性への理解が厚い。</span></td>
+            <td>「細かく言われないと動けない」特性に最も合う。<strong>1年の単位を取っておくと転籍が有利</strong>になる。人気校は倍率に注意。</td>
+          </tr>
+
+          <!-- ③ 通信制（公立） -->
+          <tr>
+            <td><strong>③ 通信制（都立）</strong><br><span class="small">（最安・自宅中心）</span></td>
+            <td>
+              <span class="school-name">都立一橋高校（通信制）</span><br><span class="small">（千代田区）</span><br><br>
+              <span class="school-name">都立新宿山吹高校（通信制）</span><br><span class="small">（新宿区）</span>
+            </td>
+            <td class="num"><strong>年間 約3.7万円</strong><br><span class="small">3年合計：約11万円<br>入学料：500円<br>受講料：1単位336円<br>教科書代：2〜3万円</span></td>
+            <td>基本は自宅学習＋定期スクーリング。</td>
+            <td><span class="badge badge-danger">要注意 ×</span><br><span class="small">自分でレポートを進める必要があり、ショート動画漬けで単位を落としやすい。</span></td>
+            <td>「制服もかけられない」特性だと、<strong>親が毎週付きっきりで管理しない限り卒業が困難</strong>。費用は最安だが単独利用は非推奨。</td>
+          </tr>
+
+          <!-- ④ 通いの通信（私立・単独） -->
+          <tr>
+            <td><strong>④ 通いの通信制</strong><br><span class="small">（私立・単独校）</span></td>
+            <td>
+              <span class="school-name">NHK学園高等学校</span><br><span class="small">（本校：国立市／東京）</span><br><span class="small">・スタンダード<br>・登校プラス（週1〜3日）</span>
+            </td>
+            <td class="num">
+              <span class="small">【支援金適用後・初年度】</span><br>
+              スタンダード：<strong>約13.6万円</strong><br>
+              登校週1日：<strong>約28.1万円</strong><br>
+              登校週2日：<strong>約37.1万円</strong><br>
+              登校週3日：<strong>約44.1万円</strong><br>
+              <span class="small">※入学金5万円込・教材費別</span>
+            </td>
+            <td>国立市に本校があり、小金井・西東京エリアから非常に近い。</td>
+            <td><span class="badge badge-warn">コース次第 ◯〜△</span><br><span class="small">スタンダードは自宅中心で危険。週2〜3日の「登校プラス」なら管理の助けになる。</span></td>
+            <td>授業料（1単位12,000円）は支援金で相殺されるが、登校を増やすと施設・サポート費が上がる。</td>
+          </tr>
+
+          <!-- ⑤ 通いの通信（私立・週5通学） -->
+          <tr>
+            <td><strong>⑤ 通いの通信制</strong><br><span class="small">（私立・毎日通学型）</span></td>
+            <td>
+              <span class="school-name">N高等学校（通学コース）</span><br><span class="small">（立川・池袋・新宿など）</span><br><br>
+              <span class="school-name">トライ式高等学院</span><br><span class="small">（サポート校／吉祥寺・立川）</span>
+            </td>
+            <td class="num">
+              N高（週5通学）：<br><strong>年間 約103万円前後</strong><br><br>
+              トライ式（普通科）：<br><strong>初年度 約80〜85万円</strong><br>（特進科：約115〜120万円）
+            </td>
+            <td>週3〜5日通学。<br>コーチ・担任がマンツーマンや少人数で進捗を管理。</td>
+            <td><span class="badge badge-ok">相性 ◎（費用×）</span><br><span class="small">手取り足取りのサポート力は最強クラス。</span></td>
+            <td>特性には最も合うが、<strong>費用が年80〜120万円と重い</strong>。「費用はかけたくない」方針とは相反する。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note">
+      <strong>補足（2026年度の就学支援金について）：</strong>2026年4月から所得制限が撤廃され、都立高校（全日制・定時制・通信制）の授業料は実質0円、私立通信制高校の授業料も1単位13,668円（年30単位まで）の上限内で相殺されます。ただし、<strong>入学金・教科書代・施設設備費・通学コース代・サポート校代は支援金の対象外</strong>で実費がかかります。
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>2. 結論：費用と特性の両方を満たす現実的な優先順位</h2>
+    <ol style="margin:0; padding-left:20px; font-size:0.9rem;">
+      <li><strong>第1候補：今の都立小金井北高で1年分の単位をできるだけ拾い、2年から「都立定時制（新宿山吹・稔ヶ丘・立川緑など）」へ転籍</strong><br>
+      → 年数万円で通えて「毎日学校へ行く強制力」「先生からの直接の指示」が確保できるため、コストと特性のバランスが最も良いルートです。</li>
+      <li><strong>第2候補：今の都立小金井北高で、担任への「合理的配慮」の相談＋家庭での1ステップ指示で粘る</strong><br>
+      → 環境変化のストレスと転校費用を避けられます。ただし「気合」ではなく、提出物チェックを学校と家庭で仕組み化することが前提です。</li>
+      <li><strong>第3候補（次点）：NHK学園（国立市）の「登校プラス（週2〜3日）」</strong><br>
+      → 都立定時制の時期・倍率が合わなかった場合の保険。自宅中心（スタンダード）は避け、必ず通学で管理してもらえるコースを選びます。</li>
+    </ol>
+  </div>
+</div>
+</body>
+</html>
